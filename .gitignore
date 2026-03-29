@@ -1,0 +1,54 @@
+# Binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+/rumah-kost
+/rumah-kost.exe
+
+# Dependency directories
+vendor/
+
+# Go workspace file
+go.work
+go.work.sum
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Logs
+*.log
+
+# OS generated files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Output of coverage tools
+*.out
+coverage.html
+
+# Database files (jika ada file lokal seperti *.db)
+*.db
+*.sqlite
+
+# Temp files
+tmp/
+temp/
+
+# Build artifacts
+dist/
+build/
